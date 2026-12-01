@@ -19,7 +19,7 @@
             <Label x:Name="DescLbl" TextColor="{StaticResource Muted}" />
             <Label Text="Status" Style="{StaticResource Field}" />
             <VerticalStackLayout x:Name="Timeline" Margin="4,8,0,0" />
-            <Button Text="View location" Style="{StaticResource Primary}" Clicked="OnLocation" />
+            <Button Text="View location" Style="{StaticResource PrimaryButton}" Clicked="OnLocation" />
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

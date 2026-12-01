@@ -30,7 +30,7 @@
             <Editor x:Name="Desc" Placeholder="Add a short description of the issue..." MaxLength="500" HeightRequest="100" AutoSize="Disabled" TextChanged="OnDesc" TextColor="{StaticResource Ink}" />
             <Label x:Name="Count" Text="0/500" HorizontalOptions="End" FontSize="12" TextColor="{StaticResource Muted}" />
             <Label x:Name="Err" TextColor="#DC2626" FontSize="13" />
-            <Button Text="Save simulated report" Style="{StaticResource Primary}" Clicked="OnSubmit" />
+            <Button Text="Save simulated report" Style="{StaticResource PrimaryButton}" Clicked="OnSubmit" />
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

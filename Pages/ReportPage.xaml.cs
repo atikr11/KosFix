@@ -20,7 +20,7 @@ public partial class ReportPage : ContentPage
         {
             FileResult? f = MediaPicker.Default.IsCaptureSupported
                 ? await MediaPicker.Default.CapturePhotoAsync()
-                : await MediaPicker.Default.PickPhotoAsync();
+                : (await MediaPicker.Default.PickPhotosAsync(new MediaPickerOptions { SelectionLimit = 1 })).FirstOrDefault();
             if (f is null) return;
             _photo = f.FullPath;
             Preview.Source = ImageSource.FromFile(_photo);

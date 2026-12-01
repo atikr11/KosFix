@@ -1,10 +1,10 @@
 using CivicWatch.Services;
 namespace CivicWatch.Pages;
-[QueryProperty(nameof(Id), "id")]
+[QueryProperty(nameof(ReportId), "id")]
 public partial class ConfirmPage : ContentPage
 {
     string _id = "";
-    public string Id
+    public string ReportId
     {
         get => _id;
         set { _id = value; var r = ReportStore.Find(value); if (r is null) return; IdLbl.Text = r.Id; TitleLbl.Text = r.Title; LocLbl.Text = "📍 " + r.Location + " · " + r.Municipality; }

@@ -2,12 +2,12 @@ using CivicWatch.Models;
 using CivicWatch.Services;
 using Microsoft.Maui.Controls.Shapes;
 namespace CivicWatch.Pages;
-[QueryProperty(nameof(Id), "id")]
+[QueryProperty(nameof(ReportId), "id")]
 public partial class DetailPage : ContentPage
 {
     public DetailPage() => InitializeComponent();
 
-    public string Id { set { var r = ReportStore.Find(value); if (r is not null) Show(r); } }
+    public string ReportId { set { var r = ReportStore.Find(value); if (r is not null) Show(r); } }
 
     void Show(Report r)
     {
@@ -38,5 +38,5 @@ public partial class DetailPage : ContentPage
     }
 
     async void OnBack(object? s, EventArgs e) => await Shell.Current.GoToAsync("..");
-    async void OnLocation(object? s, EventArgs e) => await DisplayAlert("Location", "Map view comes in the next step.", "OK");
+    async void OnLocation(object? s, EventArgs e) => await DisplayAlertAsync("Location", "Map view comes in the next step.", "OK");
 }

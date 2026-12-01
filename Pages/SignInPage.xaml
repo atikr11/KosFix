@@ -10,7 +10,7 @@
             <Label Text="Sign in to help improve your community" TextColor="{StaticResource Muted}" Margin="0,0,0,12" />
             <Entry Placeholder="Email address" Keyboard="Email" />
             <Entry Placeholder="Password" IsPassword="True" />
-            <Button Text="Sign in" Style="{StaticResource Primary}" Clicked="OnSignIn" Margin="0,8,0,0" />
+            <Button Text="Sign in" Style="{StaticResource PrimaryButton}" Clicked="OnSignIn" Margin="0,8,0,0" />
             <Label Text="or continue with" TextColor="{StaticResource Muted}" HorizontalOptions="Center" FontSize="13" />
             <Button Text="Sign in with Google" Style="{StaticResource Secondary}" Clicked="OnSignIn" />
             <Label Text="Don't have an account? Create account" HorizontalOptions="Center" FontSize="13" Margin="0,12,0,0" />
