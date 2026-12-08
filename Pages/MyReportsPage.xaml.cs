@@ -1,7 +1,7 @@
 using CivicWatch.Models;
 using CivicWatch.Services;
 namespace CivicWatch.Pages;
-public partial class MyReportsPage : ContentPage
+public partial class MyReportsPage : PanelPage
 {
     string _filter = "All";
     public MyReportsPage() => InitializeComponent();
@@ -29,6 +29,6 @@ public partial class MyReportsPage : ContentPage
     {
         if (e.CurrentSelection.FirstOrDefault() is not Report r) return;
         ((CollectionView)s!).SelectedItem = null;
-        await Shell.Current.GoToAsync($"detail?id={r.Id}");
+        await NavigateAsync($"detail?id={r.Id}");
     }
 }

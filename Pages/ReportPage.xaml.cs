@@ -1,6 +1,6 @@
 using CivicWatch.Services;
 namespace CivicWatch.Pages;
-public partial class ReportPage : ContentPage
+public partial class ReportPage : PanelPage
 {
     string? _photo;
 
@@ -11,7 +11,7 @@ public partial class ReportPage : ContentPage
         Cat.ItemsSource = ReportStore.Categories.Select(c => c.Name).ToList();
     }
 
-    async void OnBack(object? s, EventArgs e) => await Shell.Current.GoToAsync("..");
+    async void OnBack(object? s, EventArgs e) => await NavigateAsync("..");
     void OnDesc(object? s, TextChangedEventArgs e) => Count.Text = $"{e.NewTextValue?.Length ?? 0}/500";
 
     async void OnPhoto(object? s, EventArgs e)
@@ -36,7 +36,10 @@ public partial class ReportPage : ContentPage
         var location = LocationEntry.Text?.Trim();
         if (string.IsNullOrEmpty(location)) { Err.Text = "Enter a test street or landmark."; return; }
         Err.Text = "";
-        var r = ReportStore.Add(cat, municipality, location, Desc.Text ?? "", _photo);
-        await Shell.Current.GoToAsync($"confirm?id={r.Id}");
+        await NavigateAsync(() =>
+        {
+            var report = ReportStore.Add(cat, municipality, location, Desc.Text ?? "", _photo);
+            return $"confirm?id={report.Id}";
+        });
     }
 }

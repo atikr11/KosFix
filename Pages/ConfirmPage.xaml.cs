@@ -1,7 +1,7 @@
 using CivicWatch.Services;
 namespace CivicWatch.Pages;
 [QueryProperty(nameof(ReportId), "id")]
-public partial class ConfirmPage : ContentPage
+public partial class ConfirmPage : PanelPage
 {
     string _id = "";
     public string ReportId
@@ -10,6 +10,6 @@ public partial class ConfirmPage : ContentPage
         set { _id = value; var r = ReportStore.Find(value); if (r is null) return; IdLbl.Text = r.Id; TitleLbl.Text = r.Title; LocLbl.Text = "📍 " + r.Location + " · " + r.Municipality; }
     }
     public ConfirmPage() => InitializeComponent();
-    async void OnView(object? s, EventArgs e) => await Shell.Current.GoToAsync($"//main/reports");
-    async void OnHome(object? s, EventArgs e) => await Shell.Current.GoToAsync("//main/home");
+    async void OnView(object? s, EventArgs e) => await NavigateAsync($"//main/reports");
+    async void OnHome(object? s, EventArgs e) => await NavigateAsync("//main/home");
 }

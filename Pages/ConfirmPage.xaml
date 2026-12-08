@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+<pages:PanelPage xmlns:pages="clr-namespace:CivicWatch.Pages" xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="CivicWatch.Pages.ConfirmPage" Shell.NavBarIsVisible="False" Shell.TabBarIsVisible="False" BackgroundColor="#F8FAFF">
+             x:Class="CivicWatch.Pages.ConfirmPage" Shell.NavBarIsVisible="False" Shell.TabBarIsVisible="False" BackgroundColor="#F4F7F5">
     <ScrollView>
         <VerticalStackLayout Padding="24" Spacing="14">
             <Label Text="Demo report saved" Style="{StaticResource H1}" HorizontalOptions="Center" Margin="0,24,0,0" />
@@ -19,4 +19,4 @@
             <Button Text="Back to Home" BackgroundColor="Transparent" TextColor="{StaticResource Primary}" Clicked="OnHome" />
         </VerticalStackLayout>
     </ScrollView>
-</ContentPage>
+</pages:PanelPage>

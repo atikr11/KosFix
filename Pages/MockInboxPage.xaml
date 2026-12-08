@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+<pages:PanelPage xmlns:pages="clr-namespace:CivicWatch.Pages" xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="CivicWatch.Pages.MockInboxPage" Shell.NavBarIsVisible="False" BackgroundColor="#F8FAFF">
+             x:Class="CivicWatch.Pages.MockInboxPage" Shell.NavBarIsVisible="False" BackgroundColor="#F4F7F5">
     <ScrollView>
         <VerticalStackLayout Padding="18" Spacing="12">
             <Label Text="Mock Municipal Inbox" Style="{StaticResource H1}" />
@@ -14,4 +14,4 @@
             <VerticalStackLayout x:Name="Reports" Spacing="12" />
         </VerticalStackLayout>
     </ScrollView>
-</ContentPage>
+</pages:PanelPage>

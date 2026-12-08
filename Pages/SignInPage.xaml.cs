@@ -1,6 +1,6 @@
 namespace CivicWatch.Pages;
-public partial class SignInPage : ContentPage
+public partial class SignInPage : PanelPage
 {
     public SignInPage() => InitializeComponent();
-    async void OnSignIn(object? s, EventArgs e) => await Shell.Current.GoToAsync("//main/home");
+    async void OnSignIn(object? s, EventArgs e) => await NavigateAsync("//main/home");
 }

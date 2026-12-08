@@ -4,15 +4,15 @@
              xmlns:m="clr-namespace:CivicWatch.Models"
              x:Class="CivicWatch.App">
     <Application.Resources>
-        <Color x:Key="Primary">#2F6BFF</Color>
-        <Color x:Key="Ink">#0F1B3D</Color>
-        <Color x:Key="Muted">#6B7691</Color>
-        <Color x:Key="Line">#DFE5F1</Color>
-        <Color x:Key="Soft">#EAF1FF</Color>
+        <Color x:Key="Primary">#086653</Color>
+        <Color x:Key="Ink">#162E29</Color>
+        <Color x:Key="Muted">#506760</Color>
+        <Color x:Key="Line">#D9E4DF</Color>
+        <Color x:Key="Soft">#E1F2EB</Color>
 
         <Style TargetType="Label"><Setter Property="TextColor" Value="{StaticResource Ink}" /></Style>
         <Style TargetType="Entry"><Setter Property="TextColor" Value="{StaticResource Ink}" /><Setter Property="PlaceholderColor" Value="{StaticResource Muted}" /></Style>
-        <Style x:Key="H1" TargetType="Label"><Setter Property="FontSize" Value="24" /><Setter Property="FontAttributes" Value="Bold" /></Style>
+        <Style x:Key="H1" TargetType="Label"><Setter Property="FontSize" Value="30" /><Setter Property="FontAttributes" Value="Bold" /></Style>
         <Style x:Key="Field" TargetType="Label"><Setter Property="FontSize" Value="14" /><Setter Property="FontAttributes" Value="Bold" /><Setter Property="Margin" Value="0,10,0,0" /></Style>
         <Style x:Key="PrimaryButton" TargetType="Button">
             <Setter Property="BackgroundColor" Value="{StaticResource Primary}" /><Setter Property="TextColor" Value="White" />
@@ -24,7 +24,7 @@
         </Style>
         <Style x:Key="Card" TargetType="Border">
             <Setter Property="BackgroundColor" Value="White" /><Setter Property="Stroke" Value="{StaticResource Line}" />
-            <Setter Property="StrokeShape" Value="RoundRectangle 14" /><Setter Property="Padding" Value="10" />
+            <Setter Property="StrokeShape" Value="RoundRectangle 18" /><Setter Property="Padding" Value="14" />
         </Style>
 
         <DataTemplate x:Key="ReportRow" x:DataType="m:Report">

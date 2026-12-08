@@ -2,6 +2,22 @@ using CivicWatch.Pages;
 namespace CivicWatch;
 public partial class AppShell : Shell
 {
+    bool _navigating;
+
+    internal async Task NavigateOnceAsync(Func<string> route)
+    {
+        if (_navigating) return;
+        _navigating = true;
+        try
+        {
+            await GoToAsync(route(), animate: false);
+        }
+        finally
+        {
+            _navigating = false;
+        }
+    }
+
     public AppShell()
     {
         InitializeComponent();

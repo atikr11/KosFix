@@ -2,7 +2,7 @@ using CivicWatch.Models;
 using CivicWatch.Services;
 namespace CivicWatch.Pages;
 
-public partial class MockInboxPage : ContentPage
+public partial class MockInboxPage : PanelPage
 {
     static readonly Status[] Statuses = Enum.GetValues<Status>();
 

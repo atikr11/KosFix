@@ -3,7 +3,7 @@ using CivicWatch.Services;
 using Microsoft.Maui.Controls.Shapes;
 namespace CivicWatch.Pages;
 [QueryProperty(nameof(ReportId), "id")]
-public partial class DetailPage : ContentPage
+public partial class DetailPage : PanelPage
 {
     public DetailPage() => InitializeComponent();
 
@@ -37,6 +37,6 @@ public partial class DetailPage : ContentPage
         }
     }
 
-    async void OnBack(object? s, EventArgs e) => await Shell.Current.GoToAsync("..");
+    async void OnBack(object? s, EventArgs e) => await NavigateAsync("..");
     async void OnLocation(object? s, EventArgs e) => await DisplayAlertAsync("Location", "Map view comes in the next step.", "OK");
 }
