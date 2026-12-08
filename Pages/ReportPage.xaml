@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <pages:PanelPage xmlns:pages="clr-namespace:CivicWatch.Pages" xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="CivicWatch.Pages.ReportPage" Shell.NavBarIsVisible="False" BackgroundColor="#F4F7F5">
+             x:Class="CivicWatch.Pages.ReportPage" Shell.NavBarIsVisible="False" BackgroundColor="#F8FAFF">
     <ScrollView>
         <VerticalStackLayout Padding="18" Spacing="6">
             <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12" Margin="0,0,0,8">
@@ -21,9 +21,13 @@
                 </Grid>
             </Border>
             <Label Text="Choose problem category" Style="{StaticResource Field}" />
-            <Picker x:Name="Cat" Title="Select category" TextColor="{StaticResource Ink}" TitleColor="{StaticResource Muted}" />
+            <pages:DropdownField>
+                <Picker x:Name="Cat" Title="Select category" TextColor="{StaticResource Ink}" TitleColor="{StaticResource Muted}" />
+            </pages:DropdownField>
             <Label Text="Choose municipality" Style="{StaticResource Field}" />
-            <Picker x:Name="MunicipalityPicker" Title="Select demo municipality" TextColor="{StaticResource Ink}" TitleColor="{StaticResource Muted}" />
+            <pages:DropdownField>
+                <Picker x:Name="MunicipalityPicker" Title="Select demo municipality" TextColor="{StaticResource Ink}" TitleColor="{StaticResource Muted}" />
+            </pages:DropdownField>
             <Label Text="Problem location" Style="{StaticResource Field}" />
             <Entry x:Name="LocationEntry" Placeholder="Test street or landmark" MaxLength="150" TextColor="{StaticResource Ink}" />
             <Label Text="Describe the problem" Style="{StaticResource Field}" />

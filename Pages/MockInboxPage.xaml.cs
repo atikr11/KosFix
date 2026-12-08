@@ -54,7 +54,7 @@ public partial class MockInboxPage : PanelPage
                         new Label { Text = $"{report.Id} · {report.Location}", TextColor = Theme.Muted, FontSize = 13 },
                         new Label { Text = report.Description, TextColor = Theme.Muted },
                         new Label { Text = "Change status", FontAttributes = FontAttributes.Bold, FontSize = 13 },
-                        status,
+                        new DropdownField { Picker = status },
                         saved,
                     },
                 },

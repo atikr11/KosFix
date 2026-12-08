@@ -4,7 +4,7 @@ A prototype for reporting local infrastructure problems in Kosovo. In the curren
 
 ## Interface update
 
-Tap **Enter demo** on the KosFix welcome screen to explore without credentials. The main tabs now have icons, and the screens share a green palette, larger headings, and roomier report cards.
+Tap **Enter demo** on the KosFix welcome screen to explore without credentials. The main tabs now have icons, and the screens share the original blue palette, larger headings, and roomier report cards. Category, municipality, and status selectors have a blue outline and a downward arrow.
 
 Pages slide into place over 150 ms with a built-in MAUI animation that stops when the page disappears. While an app-initiated route change is underway, further navigation taps are ignored, including repeat taps on Save. The project currently targets Android. The shared transition also checks Reduce Motion when compiled for iOS.
 

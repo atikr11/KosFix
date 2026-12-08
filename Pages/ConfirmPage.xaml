@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <pages:PanelPage xmlns:pages="clr-namespace:CivicWatch.Pages" xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="CivicWatch.Pages.ConfirmPage" Shell.NavBarIsVisible="False" Shell.TabBarIsVisible="False" BackgroundColor="#F4F7F5">
+             x:Class="CivicWatch.Pages.ConfirmPage" Shell.NavBarIsVisible="False" Shell.TabBarIsVisible="False" BackgroundColor="#F8FAFF">
     <ScrollView>
         <VerticalStackLayout Padding="24" Spacing="14">
             <Label Text="Demo report saved" Style="{StaticResource H1}" HorizontalOptions="Center" Margin="0,24,0,0" />

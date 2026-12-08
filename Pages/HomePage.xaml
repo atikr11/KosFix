@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <pages:PanelPage xmlns:pages="clr-namespace:CivicWatch.Pages" xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="CivicWatch.Pages.HomePage" Shell.NavBarIsVisible="False" BackgroundColor="#F4F7F5">
+             x:Class="CivicWatch.Pages.HomePage" Shell.NavBarIsVisible="False" BackgroundColor="#F8FAFF">
     <ScrollView>
         <VerticalStackLayout Padding="18" Spacing="14">
             <VerticalStackLayout>
@@ -16,7 +16,7 @@
                     </Border>
                     <VerticalStackLayout Grid.Column="1" VerticalOptions="Center">
                         <Label Text="Report a problem" TextColor="White" FontSize="17" FontAttributes="Bold" />
-                        <Label Text="Take a photo, add location, choose a category." TextColor="#E1F2EB" FontSize="13" />
+                        <Label Text="Take a photo, add location, choose a category." TextColor="#EAF1FF" FontSize="13" />
                     </VerticalStackLayout>
                 </Grid>
             </Border>
